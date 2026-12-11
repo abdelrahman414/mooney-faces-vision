@@ -1,5 +1,7 @@
 # Mooney Faces: Evaluating Computer Vision Models
 
+![tests](https://github.com/abdelrahman414/mooney-faces-vision/actions/workflows/tests.yml/badge.svg)
+
 Do state-of-the-art vision models still "see" a face when shading is removed?
 This project builds **Mooney images** (two-tone, black-and-white faces that humans can still
 recognize) and tests four modern vision models on them.
@@ -51,6 +53,13 @@ pip install --no-deps facenet-pytorch==2.6.0
 # Mooney images (CLI or GUI)
 python tool/mooney.py batch input_dir/ output_dir/ --blur 4 --white 50
 python tool/mooney.py gui
+```
+
+Run the unit tests (no dataset needed):
+
+```bash
+pip install numpy opencv-python-headless pytest
+pytest -q
 ```
 
 The dataset is not included. Put Extended Yale B (cropped) at `data/raw/yaleb.parquet` and the

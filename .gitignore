@@ -9,3 +9,4 @@ extra/
 *.zip
 *.parquet
 *.task
+.pytest_cache/
